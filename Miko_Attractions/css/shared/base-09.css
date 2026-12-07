@@ -1,0 +1,4 @@
+
+@media (prefers-reduced-motion: reduce) {
+    .image-tilt .alternate-photo { transition: none; }
+}

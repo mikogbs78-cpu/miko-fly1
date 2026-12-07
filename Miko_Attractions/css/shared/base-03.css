@@ -1,0 +1,59 @@
+
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,*::before,*::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+}
+
+/* Original media: responsive films and editorial photography */
+.film-grid,.photo-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+}
+
+.film-grid figure,.photo-grid figure {
+    margin: 0;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.film-grid video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: var(--ink);
+}
+
+.photo-grid img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.film-grid figcaption,.photo-grid figcaption {
+    padding: 1rem;
+}
+
+.brand {
+    font-size: clamp(.95rem,3.6vw,1.2rem);
+}
+
+.btn {
+    background: #b93932;
+}
+
+.hero {
+    background-color: var(--ink);
+}
+

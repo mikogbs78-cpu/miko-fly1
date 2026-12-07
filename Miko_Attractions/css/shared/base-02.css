@@ -1,0 +1,97 @@
+
+
+/* Professional refinements — original Miko Studio visual identity retained */
+:root {
+    --shadow: 0 14px 36px rgba(40,36,61,.12);
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+}
+
+.top {
+    position: sticky;
+    top: 0;
+    box-shadow: 0 1px 0 rgba(40,36,61,.08);
+    backdrop-filter: none;
+}
+
+.hero {
+    isolation: isolate;
+    min-height: min(720px,85svh);
+}
+
+.hero-content {
+    animation: hero-rise .75s ease-out both;
+}
+
+.hero h1 {
+    text-wrap: balance;
+}
+
+.btn,.action,.card,nav a {
+    transition: transform .22s ease,background-color .22s ease,box-shadow .22s ease,color .22s ease;
+}
+
+.btn:hover {
+    box-shadow: 0 10px 22px rgba(229,83,72,.26);
+}
+
+.card {
+    border: 1px solid rgba(40,36,61,.06);
+    transition: transform .28s ease,box-shadow .28s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.card img {
+    transition: transform .45s ease;
+}
+
+/* Image motion is handled by the pointer-following effect below. */
+
+.card {
+    isolation: isolate;
+}
+
+.section-heading p {
+    max-width: 650px;
+}
+
+.action:active,.btn:active {
+    transform: translateY(1px);
+}
+
+.details[hidden] {
+    display: none;
+}
+
+footer a {
+    color: white;
+}
+
+#form-status {
+    font-weight: 700;
+    min-height: 1.5em;
+}
+
+@keyframes hero-rise {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+

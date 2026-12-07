@@ -1,0 +1,6 @@
+@media (min-width: 720px) {
+    .back-to-top {
+        right: 24px;
+        bottom: 24px;
+    }
+}

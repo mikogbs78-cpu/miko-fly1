@@ -1,0 +1,68 @@
+
+
+@media (prefers-reduced-motion:reduce) {
+    .map-btn {
+        transition: none;
+    }
+
+}
+
+/* Light and dark theme */
+.theme-toggle {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: white;
+    color: var(--ink);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.top { gap: .5rem; }
+.brand { white-space: normal; }
+
+body.dark-theme {
+    --cream: #101010;
+    --ink: #f5f5f5;
+    --muted: #d1d1d1;
+    --coral: #ff9b8e;
+    --purple: #c7b4ff;
+    --line: #555;
+    color-scheme: dark;
+}
+
+.dark-theme .top,
+.dark-theme nav,
+.dark-theme .card,
+.dark-theme .empty,
+.dark-theme .map-section,
+.dark-theme figure,
+.dark-theme .skip,
+.dark-theme .menu,
+.dark-theme .theme-toggle,
+.dark-theme .action,
+.dark-theme input,
+.dark-theme select,
+.dark-theme textarea {
+    background: #202020;
+    color: var(--ink);
+}
+
+.dark-theme .count,
+.dark-theme .action:hover,
+.dark-theme .action.faved,
+.dark-theme .map-links a {
+    background: #38303f;
+    color: var(--ink);
+}
+
+.dark-theme footer { background: #191919; }
+.dark-theme .banner { background: #503b83; }
+.dark-theme .btn.light { background: white; color: #28243d; }
+.dark-theme .film-grid video { background: #000; }
+
+/* Language selector: responsive header controls. */
+.language-select { width: auto; max-width: 110px; min-height: 44px; padding: 5px; border: 1px solid var(--line); border-radius: 8px; background: var(--cream); color: var(--ink); font: inherit; font-size: .85rem; }
+.top { flex-wrap: wrap; }

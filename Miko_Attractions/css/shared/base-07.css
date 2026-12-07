@@ -1,0 +1,16 @@
+
+
+@media (prefers-reduced-motion: reduce) {
+    .back-to-top {
+        transition: none;
+    }
+    .back-to-top:hover {
+        transform: none;
+    }
+}
+
+/* Celebration packages: mobile-first layout. */
+.package-note { border-left: 4px solid var(--coral); padding: 12px; }
+.card .package-price { color: var(--coral); font-size: 1.5rem; font-weight: bold; }
+.package-grid h2 { font-size: 1.5rem; }
+.package-grid .actions { flex-direction: column; align-items: flex-start; }

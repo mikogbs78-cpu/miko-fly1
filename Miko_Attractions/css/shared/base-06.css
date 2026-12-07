@@ -1,0 +1,38 @@
+
+
+
+/* Current page and floating back-to-top button */
+#main-nav a[aria-current="page"] {
+    color: var(--coral);
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 10;
+    width: 48px;
+    height: 48px;
+    border: 2px solid #ff9b8e;
+    border-radius: 50%;
+    background: #30213f;
+    color: white;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 0 12px #e86d9b, 0 0 22px #a58aff;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.back-to-top[hidden] {
+    display: none;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px #e86d9b, 0 0 28px #a58aff;
+}
+

@@ -1,0 +1,54 @@
+
+
+/* Google Maps links: mobile-first, keyboard accessible. */
+.map-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    min-height: 44px;
+    padding: .65rem 1rem;
+    margin-top: .75rem;
+    border-radius: 10px;
+    background: #30213f;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background .2s ease;
+}
+
+.map-btn:hover {
+    background: #69448a;
+    color: #fff;
+}
+
+.map-btn:focus-visible,.map-links a:focus-visible {
+    outline: 3px solid #a04432;
+    outline-offset: 3px;
+}
+
+.map-section {
+    margin-top: 2.5rem;
+    padding: clamp(1rem,4vw,2rem);
+    border: 1px solid #e5d9e9;
+    border-radius: 18px;
+    background: #fff;
+}
+
+.map-links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: .5rem;
+    list-style: none;
+    padding: 0;
+}
+
+.map-links a {
+    display: block;
+    padding: .75rem;
+    border-radius: 8px;
+    background: #f5eef7;
+    color: #30213f;
+    text-decoration: underline;
+}
+
