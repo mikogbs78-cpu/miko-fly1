@@ -3,7 +3,7 @@
 // Attraction information used on the home, attractions and favourites pages.
 const places = [
     {
-        id: 'eiffel',
+        id: 'eiffel tower',
         name: 'Eiffel Tower',
         category: 'Landmark',
         area: 'Champ de Mars, 7th arrondissement',
